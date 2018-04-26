@@ -7,12 +7,9 @@ sudo yum install VirtualBox-5.2 gcc make perl kernel-devel
 sudo /sbin/vboxconfig
 ```
 
-Download windows 7 and enterprise key from https://warwick.ac.uk/services/its/servicessupport/software/microsoft/download/windows.
-
-Create VM, mount iso, install Windows the usual way.
-
 ### Windows setup
-* Install Windows 7 using ISO and key from the university software website
+* Create VM and select ISO for installation.
+* Install Windows 7 using ISO and key from the university software website https://warwick.ac.uk/services/its/servicessupport/software/microsoft/download/windows.
 * Install all windows update
 
 ### Configuring telescope:
