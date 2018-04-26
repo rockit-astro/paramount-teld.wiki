@@ -7,3 +7,4 @@ sudo /sbin/vboxconfig
 
 Download windows 7 and enterprise key from https://warwick.ac.uk/services/its/servicessupport/software/microsoft/download/windows.
 
+Create VM, mount iso, install Windows the usual way.
