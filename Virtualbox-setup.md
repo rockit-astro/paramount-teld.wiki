@@ -10,7 +10,7 @@ sudo /sbin/vboxconfig
 ### Windows setup
 * Create VM and select ISO for installation.
 * Install Windows 7 using ISO and key from the university software website https://warwick.ac.uk/services/its/servicessupport/software/microsoft/download/windows.
-* Install all windows update.
+* Install all windows updates.  The first check takes a long time to process.
 * Install VirtualBox Guest Additions.
 
 ### Configuring telescope:
