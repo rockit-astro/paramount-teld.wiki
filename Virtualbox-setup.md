@@ -28,5 +28,5 @@ sudo /sbin/vboxconfig
 * Open a cmd prompt and `pip install pypiwin32 Pyro4`.
 
 ### TCS code
-* Clone and run `setup.py install` the warwick-observatory-common repo.
+* Clone and run `setup.py install` the warwick-observatory-common repo. Need to run cmd as administrator to have permission to install.
 * Clone the rasa-teld repo.
