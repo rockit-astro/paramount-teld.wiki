@@ -21,6 +21,7 @@ sudo /sbin/vboxconfig
 * Need to run TheSkySix at least once as administrator so that it can register COM objects.
 * Scripting API: http://www.bisque.com/scriptTheSkyX/classsky6_r_a_s_c_o_m_tele.html
 
-### Python setup
+### Python etc setup
 * Download and install python3.6 (64 bit), enable adding to path.
-* Open a cmd prompt and `pip install pypiwin32`.
+* Download and install git for windows.
+* Open a cmd prompt and `pip install pypiwin32 Pyro4`.
