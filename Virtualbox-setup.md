@@ -23,5 +23,6 @@ sudo /sbin/vboxconfig
 
 ### Python etc setup
 * Download and install python3.6 (64 bit), enable adding to path.
-* Download and install git for windows.
+* Download and install Notepad++.
+* Download and install git for windows - set Notepad++ as the default editor.
 * Open a cmd prompt and `pip install pypiwin32 Pyro4`.
