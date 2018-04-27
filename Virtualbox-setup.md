@@ -21,8 +21,12 @@ sudo /sbin/vboxconfig
 * Need to run TheSkySix at least once as administrator so that it can register COM objects.
 * Scripting API: http://www.bisque.com/scriptTheSkyX/classsky6_r_a_s_c_o_m_tele.html
 
-### Python etc setup
+### Other dependencies
 * Download and install python3.6 (64 bit), enable adding to path.
 * Download and install Notepad++.
 * Download and install git for windows - set Notepad++ as the default editor.
 * Open a cmd prompt and `pip install pypiwin32 Pyro4`.
+
+### TCS code
+* Clone and run `setup.py install` the warwick-observatory-common repo.
+* Clone the rasa-teld repo.
