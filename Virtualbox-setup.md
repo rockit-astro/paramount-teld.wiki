@@ -25,7 +25,7 @@ sudo /sbin/vboxconfig
 * Download and install python3.6 (64 bit), enable adding to path.
 * Download and install Notepad++.
 * Download and install git for windows - set Notepad++ as the default editor.
-* Open a cmd prompt and `pip install pypiwin32 Pyro4`.
+* Open a cmd prompt as admin and `pip3 install pypiwin32 Pyro4 astropy`.
 
 ### TCS code
 * Clone and run `setup.py install` the warwick-observatory-common repo. Need to run cmd as administrator to have permission to install.
