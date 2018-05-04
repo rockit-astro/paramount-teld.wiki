@@ -38,3 +38,9 @@ sudo /sbin/vboxconfig
 ### TCS code
 * Clone and run `setup.py install` the warwick-observatory-common repo. Need to run cmd as administrator to have permission to install.
 * Clone the rasa-teld repo.
+* Download the "Non-Sucking Service Manager" from https://nssm.cc/
+* Extract the 64 bit executable and run `nssm install rasa-teld` from a cmd prompt.
+* Set the Path to `C:\Program Files\Python36\python.exe`
+* Set the Startup directory to `C:\Users\ops\rasa-teld`
+* Set the arguments to `teld`
+* Start the service using `nssm start rasa-teld` (cmd must be run as admin)
