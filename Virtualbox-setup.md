@@ -21,6 +21,7 @@ sudo /sbin/vboxconfig
 * Install VirtualBox Guest Additions.
 * With the VM shut down configure network Adaptor 2 for the host-only network set up above.  Boot back into windows and give it a static ip 192.168.250.2
 * Run `netplwiz` from the start menu run dialog, uncheck "Users must enter a user name and password" then enter the ops password in the dialog that appears after pressing apply.
+* Pull up the firewall config and add an inbount rule allowing port 9035 for rasa-teld.
 
 ### Configuring telescope:
 * Install TheSkySix using ISO and license key.
