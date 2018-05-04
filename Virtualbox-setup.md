@@ -7,12 +7,19 @@ sudo yum install VirtualBox-5.2 gcc make perl kernel-devel
 sudo /sbin/vboxconfig
 ```
 
+#### Network adaptor
+* In the virtualbox menu select File &rarr; Host Network Manager.
+* Press the Create button to create a new Host-only network.
+* Configure with the IPv4 address 192.168.250.1
+* Disable DHCP server.
+
 ### Windows setup
 * Create VM and select ISO for installation.
 * Install Windows 7 using ISO and key from the university software website https://warwick.ac.uk/services/its/servicessupport/software/microsoft/download/windows.
 * Set the product key following the instructions at the bottom of the Warwick software page.
 * Install all windows updates.  The first check takes a long time to process.
 * Install VirtualBox Guest Additions.
+* With the VM shut down configure network Adaptor 2 for the host-only network set up above.  Boot back into windows and give it a static ip 192.168.250.2
 
 ### Configuring telescope:
 * Install TheSkySix using ISO and license key.
