@@ -20,6 +20,7 @@ sudo /sbin/vboxconfig
 * Install all windows updates.  The first check takes a long time to process.
 * Install VirtualBox Guest Additions.
 * With the VM shut down configure network Adaptor 2 for the host-only network set up above.  Boot back into windows and give it a static ip 192.168.250.2
+* Run `netplwiz` from the start menu run dialog, uncheck "Users must enter a user name and password" then enter the ops password in the dialog that appears after pressing apply.
 
 ### Configuring telescope:
 * Install TheSkySix using ISO and license key.
@@ -43,4 +44,6 @@ sudo /sbin/vboxconfig
 * Set the Path to `C:\Program Files\Python36\python.exe`
 * Set the Startup directory to `C:\Users\ops\rasa-teld`
 * Set the arguments to `teld`
+* On the Log on tab select "Allow service to interact with desktop" and change account to ops.
+* Install service.
 * Start the service using `nssm start rasa-teld` (cmd must be run as admin)
