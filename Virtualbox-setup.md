@@ -7,6 +7,9 @@ sudo yum install VirtualBox-5.2 gcc make perl kernel-devel
 sudo /sbin/vboxconfig
 ```
 
+Browse to the virtualbox website and download/install the extension pack for RDP access.
+Search the web for instructions on how to set up VM autostart, and TODO update this page.
+
 #### Network adaptor
 * In the virtualbox menu select File &rarr; Host Network Manager.
 * Press the Create button to create a new Host-only network.
@@ -40,11 +43,4 @@ sudo /sbin/vboxconfig
 ### TCS code
 * Clone and run `setup.py install` the warwick-observatory-common repo. Need to run cmd as administrator to have permission to install.
 * Clone the rasa-teld repo.
-* Download the "Non-Sucking Service Manager" from https://nssm.cc/
-* Extract the 64 bit executable and run `nssm install rasa-teld` from a cmd prompt.
-* Set the Path to `C:\Program Files\Python36\python.exe`
-* Set the Startup directory to `C:\Users\ops\rasa-teld`
-* Set the arguments to `teld`
-* On the Log on tab select "Allow service to interact with desktop" and change account to ops.
-* Install service.
-* Start the service using `nssm start rasa-teld` (cmd must be run as admin)
+* Find `C:\Program Files\Python36\python.exe` and right click &rarr; send shortcut to desktop. Set the path to the rasa-teld dir and add teld as a start argument.  Drag the shortcut to the start menu Startup Items to automatically run the daemon on login.
